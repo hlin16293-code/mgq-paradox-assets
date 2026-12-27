@@ -1,0 +1,10 @@
+{
+  "name": "mgq-paradox",
+  "version": "2.0.0",
+  "index": "char_index.json",
+  "total": 830,
+  "char_count": 794,
+  "enemy_count": 36,
+  "portrait_files": 921,
+  "official_face_hits": 794
+}

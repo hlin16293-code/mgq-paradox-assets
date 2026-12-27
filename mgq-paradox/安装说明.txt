@@ -1,0 +1,2 @@
+《勇战 RPG 终章》本地全角色头像与全身立绘包（830 条目 / 离线秒开 / 零图床依赖）
+安装方式：将整个 mgq-paradox 文件夹复制到 SillyTavern 的 public/ 目录下（即 SillyTavern/public/mgq-paradox/manifest.json），或放到 public/user/images/mgq-paradox/ 下，前端脚本会自动探测加载。
